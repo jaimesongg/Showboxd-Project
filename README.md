@@ -1,2 +1,2 @@
 # Showboxd-Project
-Letterbox inspired website but for tv shows
+Letterboxd inspired website but for tv shows
